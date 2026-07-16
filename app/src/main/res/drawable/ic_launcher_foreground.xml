@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chronos icon: a blue "C" (clock rim open on the right) with the clock hands
+     centered inside it. Cyan on dark grey. 108x108 safe-zone art. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- The C (clock rim with the right side open) -->
+    <path android:strokeColor="#35C9D6" android:strokeWidth="9.0" android:strokeLineCap="round"
+        android:fillColor="#00000000" android:pathData="M74.06,72.07 A27.0,27.0 0 1 1 74.06,35.93" />
+    <!-- minute hand (points up) -->
+    <path android:strokeColor="#35C9D6" android:strokeWidth="3.4" android:strokeLineCap="round"
+        android:fillColor="#00000000" android:pathData="M54.0,54.0 L54.00,40.00" />
+    <!-- hour hand (points lower-left, kept inside the C) -->
+    <path android:strokeColor="#35C9D6" android:strokeWidth="3.0" android:strokeLineCap="round"
+        android:fillColor="#00000000" android:pathData="M54.0,54.0 L43.37,56.85" />
+    <!-- center hub -->
+    <path android:fillColor="#35C9D6" android:pathData="M54.0,51.0 a3,3 0 1 0 0.01,0 z" />
+    <path android:fillColor="#16181C" android:pathData="M54.0,52.8 a1.2,1.2 0 1 0 0.01,0 z" />
+</vector>

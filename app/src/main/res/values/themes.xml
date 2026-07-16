@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      The app picks its OWN theme at runtime (Settings → Appearance), which may
+      not match the system's dark mode. So this XML theme must NOT assume either:
+      it only provides an opaque window and a no-action-bar shell. MainActivity
+      paints the real background colour before the first frame, and drives the
+      system-bar styles from the app's own choice.
+
+      Note the window is deliberately NOT translucent: with edge-to-edge plus
+      adjustNothing, a translucent window composites BLACK in the region the app
+      hasn't painted during an IME animation — the black-flash bug.
+    -->
+    <style name="Theme.Chronos" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/seed_background_dark</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowDisablePreview">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
